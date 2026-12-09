@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms design</title>
+</head>
+<body>
+    <!--
+    forms 
+    it is used to collect the dataforms the user and allowing user to submit the data to the server
+    ex login page,signup page,contact form,registration
+    form field are defined with input tag
+    labael tag is used to provide the hint about the text field
+    -- attributes
+    1)type=it is used to control the behhaviour of the text field
+    2)value=we can provide predefined value
+    3)name=it will carry the data to the backend as a key value pairs
+    4)for=it is used to connect the input to the label
+    required=it is specified that a field must contain value before submitted
+    min 
+    max
+    maxlenght
+    5)radio
+    6)checkboxs
+    7)drop dowm box
+    8)action = it specifies where the data should to submited
+
+    -->
+    
+    <form action="" method="post">
+    <label for="un">name</label>
+    <input placeholder="username"id="un" type="name" name="username" required maxlength="7"><br>
+    <label for="ue">emailid</label>
+    <input id="ue"type="emailid" name="useremail">
+    <label for="">city</label>
+     <input><br>
+<label>enterquantity</label>
+<input type="number" max="2" min="1"><br>
+<label for="ep">enterpassword</label>
+<input id="ep" type="password" maxlength="8"><br>
+<label for="bp">book appoinment</label>
+<input id="bp" type="datetime-local">
+<label for="gry">generatereportsyearly</label>
+<input id="gry" type="number"><br>
+<label for="">upload file</label>
+<input type="file"><br>
+<label for="">search product</label>
+<input type="search"><br>
+<label>select range</label>
+<input type="range"><br>
+<label>upload deployment file</label>
+<input type="url"><br>
+    <button type="submit">submit</button>
+    <button type="reset">reset</button>
+    </form>
+    <form>
+        <label>selct the course</label><br>
+        <label for="py">python full stack</label>
+        <input id="py" type="radio"name="stack" value="pfs">
+        <label for="java">java full stack</label>
+        <input id="java" type="radio"name="stack" value="jfs">
+        <label for="ds">datascience</label>
+        <input id="ds" type="radio"name="stack" value="ds">
+        <label for="da">datanalytics</label>
+        <input id="da" type="radio"name="stack" value="da">
+          <button type="submit">submit</button> 
+          
+          <p>select the skill</p>
+          <input  id="html" type="checkbox"name="skill" value="html">
+          <label for="html">html</label>
+          <input  id="css" type="checkbox"name="skill" value="css">
+          <label for="css">css</label>
+          <input  id="js" type="checkbox"name="skill" value="js">
+          <label for="js">javascript</label>
+        <button type="submit">submit</button>
+
+        <p>select the branch</p>
+        <select name="branch" id="">
+        <option value="vizag">vizag</option>
+        <option value="hyb">hyb</option>
+        <option value="vijayawada">vijayawada</option>
+            
+        </select><br>
+
+        <label>about you</label>
+        <textarea name="" rows="5" col="5" id=""></textarea>
+    </form>
+</body>
+</html>
