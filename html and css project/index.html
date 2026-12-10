@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>restaurent website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zeyada&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+  html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+  *{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+  }
+    header{
+      z-index: 20;
+        background-color: white;
+        display:flex;
+        font-family: 'Times New Roman', Times, serif;
+        justify-content: space-between;
+        padding: 20px;
+        align-items: center;
+        position: sticky;
+        top:0%;
+        border:2px solid black;
+        border-radius: 5px;
+    }
+    
+    nav a{
+    padding: 15px; 
+
+    }
+.s1{
+        background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('download.jpg');
+        height:100vh; 
+        background-repeat: no-repeat;
+        color:white;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .s1 .icons{
+        position: fixed;
+        top:50;
+        right:0;
+        padding: 10px;
+        margin: 20px;
+        background-color: white;
+        color:black;
+
+    }
+    .div{
+      padding:40px;
+        background-color: white;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .s2{
+      height: 80vh;
+      padding:5%;
+        background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('download 4.jpg') ;
+        padding:20px;
+        display: flex;
+         /* justify-content: center; */
+        align-items: center;
+        color:white;
+        text-align: center;
+    }
+    .s2 img{
+        width:50%;
+        height:50%;
+        border-radius: 20px;
+    }
+    .card{
+        background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('download 4.jpg');
+        border:2px solid black;
+        border-radius: 2px;
+        margin:3px;
+        padding:5px;
+        text-align: center;
+
+
+
+        
+    }
+
+.s2 h2, .s2  p{
+     font-family: "Oswald", sans-serif;
+
+}
+.s3{
+    background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('download 2.jpg');
+    height:100vh;
+    background-repeat:no-repeat;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:white;
+    font-size: 2rem;
+    font-family: bold;
+}
+.s3 img{
+    padding: 40px;
+    width:70%;
+    height:50%;
+    box-shadow: 3px;
+    border-radius:5px;
+}
+.s3 a:hover{
+    color:cornsilk;
+}
+.s4{
+    background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('download 2.jpg') ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px;
+    margin:20px;
+    color:white;
+    font-size: 2rem;
+
+}
+.s4 img{
+    width:90%;
+    height:90%;
+    border-radius:5px;
+    border:2px solid black;
+    box-shadow: 20px;
+
+}
+.s4 a:hover{
+    color:cornsilk;
+}
+.dv1{
+    background-color: white;
+    text-align: center;
+ font-family: Arial, Helvetica, sans-serif;
+ text-decoration: underline red;
+}
+.s5{
+    padding:15px;
+    display: grid;
+    gap:20px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.s5 img{
+    width:70%;
+    height:70%;
+    border:2px solid white;
+    border-radius: 2px;
+}
+
+.child{
+        /* border:2px solid black; */
+        border-radius: 2px;
+        text-align: center;
+}
+.s6{
+    background-image:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)), url('download 4.jpg');
+    height: 100vh;
+    padding:40px 190px;
+    color:rgb(0, 0, 0);
+    /* color:black; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    font-size: 1.4rem;
+
+}
+.s6 .child2{
+     height: 100%;
+    width:100%;
+    padding: 20px;
+    text-align: center;
+}
+
+.s6 button{
+    color:black;
+    background-color: transparent;
+
+}
+.s7 {
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('download 4.jpg');
+    height:100vh;
+  padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+.child3{
+     background-color: white;
+  width: 100%;
+  max-width: 850px;
+  padding: 50px 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.child3 h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.child3 form {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 35px 30px;
+}
+ .child3 form input:nth-child(1),
+.child3 form input:nth-child(2) {
+  grid-column: span 3;
+}
+.child3 form input:nth-child(3),
+.child3 form input:nth-child(4),
+.child3 form input:nth-child(5) {
+  grid-column: span 2;
+}
+.child3 form input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #dcdcdc;
+  padding: 10px 5px;
+  font-size: 14px;
+  color: #333;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+.child3 form input::placeholder {
+  color: #888;
+  font-style: italic;
+}
+.child3 form input:focus {
+  border-bottom-color: #222;
+}
+.child3 form button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  margin-top: 15px;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #222;
+  cursor: pointer;
+  padding: 10px 25px;
+}
+.child3 form button:hover {
+  opacity: 0.6;
+}
+
+.s8{
+display: flex;
+justify-content:space-between;
+align-items: center;
+padding:20px;
+text-align: center;
+
+
+}
+.s8 .iframe{
+    width:50%;
+    height:100%;
+}
+footer{
+  background-color: black;
+  padding:20px;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  color:white;
+
+}
+
+</style>
+</head>
+<body>
+   
+     <header>
+      <h1><div><b>spicy lovers</b></div></h1>  
+      <nav>
+        <div>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">menu</a>
+        <a href="">Reservation</a>
+        <a href="">Contact us</a>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-brands fa-square-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-square-x-twitter"></i>
+         </div>
+      </nav> 
+     </header> 
+     <section class="s1">
+      <div data-aos="fade-up-right"><h2>Perminum flavors</h2>
+      <h1>Restaurent </h1>
+    
+      <h1>& party dining</h1>
+    </div>
+      <div class="icons">
+       <div><i class="fa-solid fa-bars"></i></div>
+       <br>
+       <div><i class="fa-sharp-duotone fa-regular fa-user-headset"></i></div>
+        <br>
+        <div><i class="fa-brands fa-whatsapp"></i></div>
+        <br>
+        <div><i class="fa-brands fa-square-instagram"></i></div>
+        <br>
+        <div><i class="fa-solid fa-square-envelope"></i></div>
+
+      </div>
+    </section>
+
+     <div class="div"><h1>what we offer for you</h1></div>
+      <section class="s2">
+      <div data-aos="zoom-in" class="card">
+        <div data-aos="zoom-in" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTtWQFgd3t1sPPSxlnk-0TT5KOM6GnliFxVKqudAMSTA&s=10"></div>
+        <div data-aos="zoom-in"><h2>Special chicken briyani</h2>
+        <p>The authentic species and natural falvour and natural ingridents</p></div>
+      </div>
+      <div data-aos="zoom-in" class="card">
+        <div data-aos="zoom-in"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnzMHsIb-3g6wEyUJxngLExjEwDFOrgBemE1uT5gIEr9EZuTN-8Tt2pfM&s=10"></div>
+        <div data-aos="zoom-in"><h2> natu kodi briyani</h2>
+        <p>The authentic species and natural falvour and natural ingridents</p></div>
+      </div>  
+      <div data-aos="zoom-in"class="card">
+        <div data-aos="zoom-in"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqHX01_NY3OvB3PAQt-fAfWZUWMoVvwEj0AsiBduUAcw&s=10"></div>
+       <div data-aos="zoom-in"> <h2>Buta briyani</h2>
+        <p>The authentic species and natural falvour and natural ingridents</p></div>
+      </div>  
+      </section>
+
+      <section class="s3" >
+       <div data-aos="zoom-in"><img src="download 3.jpg"></div> 
+       <div data-aos="fade-left"><h1>Royala briyani</h1>
+        <p>The arthentic flovers of godavari and fresh prawn and natural ingridents in the making</p>
+        <a href="">About the dish</a>
+    </div>
+      </section>
+
+      <section class="s4">
+       <div  data-aos="fade-up-right">
+        <h1>Konaseema Kodi Pulao</h1>
+        <p>Konaseema Kodi pulao is the famous special dish in andhra pradesh</p>
+        <a href="">Read more </a>
+       </div>
+        <div data-aos="fade-left" ><img src="download 5.jpg"></div>
+      </section>
+
+      <div class="dv1"><h1>our team</h1></div>
+      <section class="s5">
+        <div class="child"><img src="my image.jpeg">
+        </div>
+        <div data-aos="fade-left">
+         <h2>Venkata maneendra</h2> 
+         <h1>chairman</h1>
+         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis tortor eget sodales ultrices.</p>  
+        </div>
+         <div class="child"><img src="my image.jpeg"></div>
+        <div data-aos="fade-left">
+         <h2>Pavan</h2> 
+         <h1>Director</h1>
+         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis tortor eget sodales ultrices.</p>  
+        </div>
+         <div class="child"><img src="my image.jpeg"></div>
+        <div data-aos="fade-left">
+         <h2>srinidh</h2> 
+         <h1>wine Director</h1>
+         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis tortor eget sodales ultrices.</p>  
+        </div>
+         <div class="child"><img src="my image.jpeg"></div>
+        <div data-aos="fade-left">
+         <h2>chandu</h2> 
+         <h1>head chief</h1>
+         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis tortor eget sodales ultrices.</p>  
+        </div>
+      </section>
+
+
+      <section class="s6">
+       <div data-aos="zoom-in" class="child2">
+        <h1 >The restaurent menu items</h1>
+        <h2>Starters</h2>
+        <ul>
+         <li>chicken 555 rs:160</li>
+         <br>
+         <li>mutton kheema balls  rs:250</li>
+         <br>
+         <li>chicken 65 rs:150 </li> 
+         <br>
+         <li>prawn chill rs:300</li>
+         <br>
+         <li>applofish rs:360</li>  
+        </ul>
+        </div>
+        <div data-aos="zoom-in">
+         <h2>Main items</h2>
+        <ul>
+         <li>chicken briyani rs:180</li>
+         <br>
+         <li>mutton briyani rs:250</li>
+         <br>
+         <li>potlam briyani rs:300</li> 
+         <br>
+         <li>prawn briyani rs:300</li>
+         <br>
+         <li>applofish  briyani rs:360</li>  
+        </ul>
+        <button>more items</button>
+       </div>
+      </section>
+
+      <section class="s7">
+      <div class="child3">
+      <h1>Select a Date & Book Now</h1>
+      <form  data-aos="flip-up">
+      <input placeholder="name">
+      <input placeholder="email address">
+      <input type="date">
+      <input type="time">
+      <input type="no of persons"> 
+   <button>Book now</button>
+      </form>  
+      </div>  
+      </section>
+
+  <section class="s8">
+    <div>
+     <h1>How to Find & Contact Us</h1>
+     
+     
+     <h2>Monday - Thursday
+
+10:00 - 22:00</h2>
+<br>
+<h2>Friday - Saturday
+
+11:00 - 21:00
+
+</h2>
+<br>
+<h2>Sunday
+
+Closed
+
+</h2>
+</div>
+
+<div>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5950671.270192638!2d75.54978390491208!3d17.04656854569235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a39430fa1730665%3A0x4218609f8608df8a!2sCodegnan!5e1!3m2!1sen!2sin!4v1796449371927!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+
+  </section>
+
+  <footer>
+  <h1>spicy lovers</h1>
+  <p>Maneendra website builders</p> 
+  <i class="fa-brands fa-square-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-square-x-twitter"></i>
+  </footer>
+
+    
+     
+
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
+  <script>
+  AOS.init();
+</script>  
+</body>
+</html>
