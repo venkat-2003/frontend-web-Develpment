@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex box model</title>
+</head>
+<style>
+    .parent{
+background-color: burlywood;
+display:flex;
+flex-direction: row-reverse;
+flex-direction: column;
+flex-direction: column-reverse;
+flex-direction: row;
+gap:20px;
+justify-content: center;
+
+justify-content: end;
+justify-content: space-evenly;
+justify-content: space-around;
+justify-content: safe;
+height: 100vh;
+align-items: stretch;
+align-items: start;
+align-items: end;
+align-items: center;
+flex-wrap: wrap;
+flex-wrap: wrap-reverse;
+align-content: center;
+align-content: end;
+align-content: start;
+align-content: space-between;
+align-content: space-around;
+align-content: space-evenly;
+flex-flow: wrap row-reverse;
+    }
+    .child{
+        background-color: chartreuse;
+        color: azure;
+        padding: 20px;
+        width:100px;
+        flex-basis: 25%;
+        
+    }
+    header{
+        background-color: blueviolet;
+        padding:20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+    }
+    section{
+        background-color: cornflowerblue;
+        padding: 20px;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+<body>
+   <!-- absolute units: fixed units
+    cm
+    mm
+    m
+    INCH
+    px
+
+    ralative units
+    1)percentage- it will always depends on the parent
+    width,margin,padding
+    2)viewport
+    it always bepends on viewport screen
+    width-100vm
+    height:100vw 
+    flex box
+    flex is used to align the content of the page properly
+    flex parent itens
+    dispaly flex
+    flex direction
+    flex child items
+    -->
+    <header>
+<h1>company name</h1>
+<nav>
+    <button>home</button>
+    <button>about</button>
+    <button>services</button>
+    
+</nav>
+    </header>
+    <section>
+        <div>
+          <h1>the company page</h1>
+          <p>the company of making agents</p>  
+        </div>
+    </section>
+
+    <div class="parent">
+    <div class="child">html</div>
+    <div class="child">css</div>
+    <div class="child">js</div>
+    <div class="child">react</div>
+     <div class="child">html</div>
+    <div class="child">css</div>
+    <div class="child">js</div>
+    <div class="child">react</div>
+    <div class="child">html</div>
+    <div class="child">css</div>
+    <div class="child">js</div>
+    <div class="child">react</div>
+    </div>
+
+
+
+</body>
+</html>
