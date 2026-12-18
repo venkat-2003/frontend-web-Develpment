@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>template 2</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    header {
+        margin: 15px;
+        padding: 20px;
+        background-color: rgb(24, 22, 22);
+        color: white;
+        display: flex;
+        position: sticky;
+        top: 0%;
+        /* justify-content: center; */
+
+    }
+
+    header nav {
+        background-color: black;
+
+    }
+
+    header button {
+        background-color: black;
+        color: white;
+        padding: 5px;
+        border: 2px solid white;
+        border-radius: 2px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .dv1 {
+        background-color: white;
+        display: flex;
+        justify-content: center;
+    }
+
+    .dv1 img {
+        height: 100%;
+    }
+
+    .dv2 {
+        text-align: center;
+        margin: 20px;
+    }
+    .parent{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        justify-content: space-between;
+    }
+
+    .dv3 {
+        text-align: center;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin: 20px;
+
+    }
+
+    .dv4 {
+        text-align: center;
+
+    }
+
+    .dv4 button {
+        background-color: black;
+        color: white;
+        padding: 10px;
+    }
+
+    .dv5 {
+        background-color: white;
+        display: flex;
+        justify-content: center;
+    }
+
+    .dv5 img {
+        width: 100%;
+        height: 100%;
+    }
+</style>
+
+<body>
+    <header>
+        <nav>
+            <button>HOME</button>
+            <button>About</button>
+            <button>members</button>
+            <button>contacts</button>
+            </button>
+        </nav>
+    </header>
+    <div class="dv1">
+        <img src="https://www.w3schools.com/w3css/img_la.jpg">
+    </div>
+    <div class="dv2">
+        <h1>The Brand</h1>
+        <p>This is our band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+            laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+    <section>
+        <h1>Brand members</h1>
+        <div class="parent">
+        <div class="card">
+            <img src="https://www.w3schools.com/w3css/img_bandmember.jpg">
+            <p>Ram charan</p>
+        </div>
+        <div class="card">
+            <img src="https://www.w3schools.com/w3css/img_bandmember.jpg">
+            <p>Ram charan</p>
+        </div>
+        <div class="card">
+            <img src="https://www.w3schools.com/w3css/img_bandmember.jpg">
+            <p>Ram charan</p>
+        </div>
+        </div>
+    </section>
+    <div class="dv3">
+        <h1>contacts</h1>
+        <h2>Chicago, US</h2>
+        <h3>Phone: +00 151515</h3>
+        <h3>Email: mail@mail.com</h3>
+    </div>
+    <div class="dv4">
+        <form>
+            <lable>name</lable>
+            <input  placeholder="name">
+            <lable>email</lable>
+            <input placeholder="email">
+            <label>message</label>
+            <input placeholder="message">
+            <button>submit</button>
+        </form>
+    </div>
+    <div class="dv5">
+        <div><img  src="https://www.w3schools.com/w3css/map.jpg"></div>
+    </div>
+</body>
+
+</html>

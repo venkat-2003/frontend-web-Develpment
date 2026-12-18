@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web page creation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    header,footer{
+        background-color: black;
+        color: white;
+        display: flex;
+        padding:2%;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header span{
+            color:green;
+            border:2px solid green;
+            padding:10px;
+            margin:10px;
+    }
+    nav a{
+        color: white;
+        padding:10px;
+        transition:all 0.2s;
+    }
+nav a:hover{
+    color:green;
+}
+.s1{
+    background-color: black;
+    color: white;
+    padding:2%;
+    display:flex;
+    align-items: center;
+    line-height: 1.5;
+}
+.s1>div{
+    flex-basis: 50%;
+}
+.s1 span{
+color:green;
+}
+.s1 img{
+    height: 100%;
+    width:100%;
+}
+.btn1,.btn2{
+padding:10px;
+border: 2px solid green;
+color:white;
+background-color: transparent;
+transition: all 0.2s;
+}
+.btn1{
+    background:green;
+    color:black;
+}
+.btn1:hover,.btn2:hover{
+    transform:translate(0,-3px);
+}
+.s2{
+    background-color: black;
+    padding:20px;
+}
+.s2>div{
+    background-color: rgb(101, 94, 94);
+    height: 80vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.s2 h1{
+    background-color: burlywood;
+    color:white;
+    padding: 20px;
+}
+.s3{
+    background-color: rgb(102, 90, 90);
+    padding:5%;
+    color:white;
+    text-align: center;
+}
+.parent{
+    display:flex;
+    gap:20px;
+    font-size: 1.1rem;
+    padding:1%;
+}
+
+.child{
+    padding:30px;
+    text-align: center;
+    background-color: rgb(64, 64, 75);
+    height: 40vh;
+    transition:all 0.2s;
+    border:1px solid black;
+}
+.child i{
+    font-size: 3.3rem;
+    color:green;
+}
+.s3 h1{
+text-decoration: underline green;
+
+}
+.child:hover{
+    border:1px solid green;
+    transform: translate(0,-5px);
+}
+.s4{
+    background: black;
+    padding:4%;
+    color:white;
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.items{
+   background-color: grey; 
+   padding:20px;
+   flex-basis: 30%;
+   line-height: 1.0;
+}
+
+.s4 img{
+    width:100%;
+    height:300px;
+    border: 2px solid white;
+    border-radius: 3px;
+}
+.s5{
+    background-color: rgb(16, 15, 15);
+    padding:4%;
+    color: white;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+table{
+    width:100%;
+    padding:20px;
+}
+td,th{
+    border:2px solid white;
+    padding:20px;
+}
+th{
+    background-color: green;
+}
+.s5 h1{
+    text-decoration: underline green;
+}
+.s6{
+    background-color: black;
+    padding: 4%;
+    color: white;
+    display:flex;
+}
+.s6>div{
+    font-size: 1.5rem;
+    line-height: 1.6;
+    flex-basis: 50%;
+}
+.s6 i{
+    color: chartreuse;
+}
+li::marker{
+    color: coral;
+}
+.s6 h1{
+    color: blueviolet;
+}
+</style>
+<body>
+    <header>
+      <h1> <span>VM</span>venkata maneendra</h1> 
+      <nav>
+        <a href="">About</a>
+        <a href="">Achivements</a>
+        <a href="">education</a>
+        <a href="">Projects</a>
+        <a href="">Contact</a>
+      </nav> 
+    </header>
+    <section class="s1">
+      <div>
+        <h1>HI am <span>maneendra</span></h1>
+        <h2>I build simple and clean websites</h2>
+        <p>I am web developer students who haver turning ideas into real,working web pages</p>
+        <button class="btn1">view prolects</button>
+        <button class="btn2">download cv</button>
+      </div>
+      <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2hokGDQgzXaabYkpuI2yCLyph99F1Q_0H28vvpXmaEQ&s=10">
+      </div>
+    </section>
+    <section class="s2">
+        <div>
+            <h1>Full stack developer</h1>
+        </div>
+    </section>
+    <section class="s3">
+        <h1>WHAT I DO</h1>
+        <div class="parent">
+            <div class="child">
+                <i class="fa-solid fa-desktop"></i>
+                <h3>Web design</h3>
+                <p>the proper creating of the we pages</p>
+            </div>
+             <div class="child">
+                <i class="fa-solid fa-code"></i>
+                <h3>Development</h3>
+                <p>the proper design of the web development</p>
+            </div>
+            <div class="child">
+                <i class="fa-solid fa-chart-simple"></i>
+                <h3>performance</h3>
+                <p>the building of the proper pages</p>
+            </div>
+            <div class="child">
+            <i class="fa-regular fa-bell"></i>
+                <h3>support</h3>
+                <p>we will give 24/7 support</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="s4">
+        <div class="container">
+            <div class="items"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmrSt4G2Dhj55dd67VauYM81tk8fnJPKDoQNqIO11uSQ&s=10">
+         <h3>profolio website</h3>
+         <p>the website creation and deatail</p> 
+         <button class="btn2">view projects</button>
+         </div>  
+        <div class="items"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtglKhaU_uWvvVVno_Liu9_p8KOdRj0HxFcYVfCU8Y3A&s=10">
+         <h3>student registration form</h3>
+         <p>to login the page the form must be register</p> 
+         <button class="btn2">sign form</button>
+         </div>  
+         <div class="items"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq8GZWJonhBS-XT49s3xiBRIHl7oC15wkSTNobKeDsLA&s=10">
+         <h3>caluclator</h3>
+         <p>to caluclator</p> 
+         <button class="btn2">To do works</button>
+         </div>  
+        </div>
+    </section>
+    <section class="s5">
+        <h1>education details</h1>
+         <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Instituation</th>
+                <th>Year</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+              <td>High school</td>
+              <td>Bhashyam public school</td>
+              <td>2019-2020</td> 
+              <td>Ankapalli</td> 
+            </tr>
+            <tr>
+              <td>Intermediate</td>
+              <td>Sai kulwanth</td>
+              <td>2020-2022</td> 
+              <td>Ankapalli</td> 
+            </tr>
+            <tr>
+              <td>Degree</td>
+              <td>Aditya degree college</td>
+              <td>2022-2025</td> 
+              <td>Gopalapatnam</td> 
+            </tr>
+         </table>
+    </section>
+    <section class="s6">
+      <div>
+      <h1>Achivements</h1>
+       <ul>
+        <li>the html master</li>
+        <li>completed html and css code</li>
+        <li>constistency learning</li>
+        <li>practice in the motre websites</li>
+       </ul>
+      </div>
+      <div>
+        <h1>Contacts</h1>
+        <p><i class="fa-solid fa-phone"></i>phone 8328209009</p>
+        <p><i class="fa-solid fa-envelope"></i>email:venkatsaragadm@gamil.com</p>
+        <p><i class="fa-solid fa-globe"></i>wedsite:www.venkat.com</p>
+        <p><i class="fa-solid fa-location"></i>location:anakapalli</p>
+      </div>
+    </section>
+    <footer>
+        <p> &copy: 2026 venkat maneendra.All rights reserved</p>
+        <div>
+          <i class="fa-brands fa-github"></i>  
+          <i class="fa-brands fa-linkedin"></i>
+          <i class="fa-brands fa-twitter"></i>  
+        </div>
+    </footer>
+
+</body>
+</html>
