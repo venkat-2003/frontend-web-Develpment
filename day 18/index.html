@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h">hello page</h1>
+
+    <p id="para"></p>
+    <!-- 
+
+   dom- document object model
+it is used to manipulate the html strucute and css from js
+
+1)methods
+it is used to retrievve the element
+
+2)properties
+it is used to change the content, apply the styles,adding the functionalites
+let a = document.getElementById('title')
+a.innerHTML = 'welcome to the webpage'
+        a.style.color = 'blue'
+        a.style.background = 'orange'
+        a.style.padding = '20px'
+        console.log(a)
+
+        let b = document.getElementById('grading')
+        b.innerHTML=`hello ${name} for your ${marks} marks the grade is ${grade} `
+
+
+
+        loops
+        loops are used to execute a block of code repeatedly
+
+        1) for loop
+        it is also called as counter based loop
+        it is used when the iteration are known
+
+        for(vizag;island;source){
+        //journey
+        }
+
+        for(initialization;conditon;updation){
+        //block of code
+        }
+
+        for(let i=0;i<=10;i++){
+        console.log(i)
+        }
+
+        2) while loop
+        it is also called event based loop
+        it is used when the iterations are not know
+
+        initializaion
+        let j=10
+
+        while(condition)
+        while(j<=20){
+        console.log(j)
+        updation
+        J++}
+
+        3) do while loop
+        4) for in loop
+        5) for of loop
+      
+
+        2) conditional statements
+        it was used to execcute a  blocck of code based on the conditions
+
+           1) if- it wil execute only when the condition is true
+           if(cond){
+           //block of code
+           }
+           
+           2) if else-it will execute if block when the cond is true otherwise else block
+           if (cond){
+           //block of code
+           }else{
+           //block of code
+           }
+
+
+           3) if else if 
+           it was used when there is a multiple conditons if the cond1 is true then 
+           if block will be executed otherwise it will move to the if else block 
+           when if else block is false then only it will execcute else block
+           if(cond1){
+           //if block of code
+           }else if(cond2){
+           //else if block of code
+           }else{
+           //else block
+           }
+
+
+    let inp1=+prompt('enter a num')
+    let inp2=+prompt('enter a num')
+    console.log(inp1,inp2)
+    console.log(inp3+inp4)
+    
+     let student=true
+   if(student){
+      console.log("access granted for the portal")
+   }
+    if(student){
+        console.log("access granted for the portal")
+    }else{
+        console.log("access denied")
+    }
+
+     let name=prompt('enter your name')
+     let marks=prompt('enter your marks')
+     let grade;
+
+     if(marks>75 && marks<100){
+        grade="A grade"
+     }else if(marks>35){
+        grade="B grade"
+     }else{
+        grade="f fail"
+     }
+       console.log(grade,marks,name)
+
+       console.log(`hello ${name} for your ${marks} marks the grade is ${grade} `)
+    loops
+    loops are 
+    
+    -->
+    <script>
+    let a=document.getElementById('h')
+    a.innerHTML='welcome to the page'
+    a.style.color='blue'
+    a.style.background='ornage'
+    a.style.padding='20px'
+    console.log(a)
+    
+   let p=document.getElementById('para')
+   p.innerHTML=`hello ${name} for your ${marks} marks the grade is ${grade}`
+   p.style.color='green'
+   p.style.background='ornage'
+   p.style.padding='20px'
+   console.log(p)
+    
+   for(let i=0;i<10;i++){
+    console.log(i)
+   }
+   
+
+   let j=10
+
+   while(j<=20){
+    console.log(j)
+    j++
+   }
+
+    </script>
+</body>
+</html>

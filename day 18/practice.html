@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h">hello</h1>
+    <h2 id="hello"></h2>
+    <h3 id="number"></h3>
+    <H1 ID="LOOP"></H1>
+    <script>
+    let name=prompt('enter your name')
+    let age=prompt('enter your age')
+    let city=prompt('enter your city')
+    console.log(name,age,city)
+    
+    let a=document.getElementById('h')
+    a.innerHTML='the details of the student'
+    a.style.color='blue'
+    a.style.background='orange'
+    a.style.padding='20px'
+
+    let marks=prompt('enter your marks')
+    let grade=+prompt('enter your grade')
+    
+    if(marks>75 && marks<100){
+        grade="A grade"
+     }else if(marks>35){
+        grade="B grade"
+     }else{
+        grade="f fail"
+     }
+     console.log(marks,grade)
+      let b=document.getElementById('hello')
+    b.innerHTML='the marks and grades of the student '
+    b.style.color='blue'
+    b.style.background='orange'
+    b.style.padding='20px'
+
+
+    let num=+prompt('enter the number')
+    if(num%2==0){
+        console.log("even");
+    }else{
+        console.log("odd");
+    }
+
+    let c=document.getElementById('number')
+    c.innerHTML='result'
+    c.style.color='blue'
+    c.style.background='orange'
+    c.style.padding='20px'
+    
+     let nu=prompt('enter the number')
+     for(let i=1;i<=50;i++){
+        console.log(i)
+     }
+
+     let d=document.getElementById('Loop')
+    d.innerHTML='loop result'
+    d.style.color='blue'
+    d.style.background='orange'
+    d.style.padding='20px'
+
+
+    </script>
+</body>
+</html>
