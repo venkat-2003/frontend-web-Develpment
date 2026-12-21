@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regex Form Validation</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#f4f4f4;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            width:400px;
+        }
+
+        form{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .form-group{
+            margin-bottom:20px;
+        }
+
+        label{
+            display:block;
+            margin-bottom:5px;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:5px;
+            outline:none;
+        }
+
+        input:focus{
+            border-color:black;
+        }
+
+        small{
+            color:red;
+        }
+
+        .submit-btn,
+        .show-btn{
+            width:100%;
+            padding:12px;
+            border:none;
+            background:black;
+            color:white;
+            border-radius:5px;
+            cursor:pointer;
+            margin-top:10px;
+        }
+
+        .submit-btn:hover,
+        .show-btn:hover{
+            background:#333;
+        }
+
+        #successmessage{
+            margin-top:20px;
+            text-align:center;
+            color:green;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    
+    <form action="" class="container" id="registerform">
+        <h1>User Registration</h1>
+        <div class="form-group">
+            <label for="">Full Name</label>
+            <input id="name" type="text" placeholder="enter your name">
+            <small id="nameerror"></small>
+        </div>
+        <div class="form-group">
+            <label for="">Email</label>
+            <input id="mail" type="text" placeholder="enter your mail">
+            <small id="mailerror"></small>
+        </div>
+        <div class="form-group">
+            <label for="">Password</label>
+            <input id="password" type="text"  placeholder="enter your password">
+            <small id="passworderror"></small>
+        </div>
+        <div class="form-group">
+            <label for="">Confirm Password</label>
+            <input id="cpassword" type="text" placeholder="confirm your password">
+            <small id="cpassworderror"></small>
+        </div>
+
+        <button type="submit" class="submit-btn">submit</button>
+
+        <div id="successmessage"></div>
+    </form>
+
+    <script>
+        let registerform=document.getElementById('registerform')
+        registerform.onsubmit=function(e){
+            e.preventDefault()
+
+            let name=document.getElementById('name')
+            let mail=document.getElementById('mail')
+            let password=document.getElementById('password')
+            let cpassword=document.getElementById('cpassword')
+
+            let nameerror=document.getElementById('nameerror')
+            let mailerror=document.getElementById('mailerror')
+            let passworderror=document.getElementById('passworderror')
+            let cpassworderror=document.getElementById('cpassworderror')
+
+            let success=document.getElementById('successmessage')
+
+            let isvalid=true
+            if(name.value==''){
+                nameerror.innerHTML='Name is required'
+                isvalid=false
+            }
+
+let emailpattern=/[a-z0-9.]+@[a-z]+\.[a-z]{3}/
+let passwordpattern=/(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[@#$%^]).{8,12}/
+
+            if(!mail.value.match(emailpattern)){
+              mailerror.innerHTML='Enter valid email'
+              isvalid=false
+            }
+
+
+            if(!password.value.match(passwordpattern)){
+        passworderror.innerHTML='Password must contain uppercase, number ,special and minimum 8 characters'
+              isvalid=false
+            }
+
+            if(password.value!=cpassword.value){
+                cpassworderror.innerHTML='password is not matching'
+            }
+
+            
+            if (isvalid){
+                success.innerHTML='Form submitted successfully'
+            }
+
+
+        }
+    </script>
+
+    
+
+
+
+</body>
+</html>

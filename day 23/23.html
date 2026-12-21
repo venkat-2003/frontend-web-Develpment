@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form creating method and rules</title>
+</head>
+<body>
+    <form action="" id="registerform">
+        <input type="text" id="inp1"> <br>
+        <input type="email" id="inp2">
+        <button type="submit">submit</button>
+    </form>
+
+    <script>
+        let  form=document.getElementById('registerform')
+         form.onsubmit=function (e){
+            //it will prevent the automatic form resubmission
+            e.preventDefault()
+
+            //how to access form values
+            // console.log(e.target[0].value)
+            // console.log(e.target[1].value)
+
+            //2nd way
+            let inp1=document.getElementById('inp1')
+            console.log(inp1.value)
+            let inp2=document.getElementById('inp2')
+            console.log(inp2.value)
+            console.log('form submmited')
+        }
+/*
+regex //regular experssions
+
+it is used to add the validation
+
+1) text match
+let str='hello'
+let pattern=/hello/
+
+2)
+single occurence smallcase - /[a-z]/
+multiple occurence smallcase - /[a-z]+/
+uppercase- /[A-Z]+/
+number - /[0-9]+/
+alphanumerical- /[0-9a-zA-Z]+/
+special character- /[@#%^&]+/
+
+email
+
+name- [a-z0-9.]+
+symbol- @
+gmail- [a-z]+
+. -  \.
+com-[a-z]{3}
+
+password
+one uppercase- (?=.*[A-Z])
+one lowercase= (?=.*[a-z])
+one number- (?=.*[0-9])
+one speccial- (?=.*[@#$%^])
+lenght-{8,12}
+
+*/ 
+let str='8758409893'
+let pattern=/[0-9]{10}/
+console.log(str.match(pattern))
+
+let emailpattern=/[a-z0-9.]+@[a-z]+\.[a-z]{3}/
+let emailtext='john@gmail.com'
+console.log(emailtext.match(emailpattern))
+
+let passwordpattern=/(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[@#$%^]).{8,12}/
+let password='Admin@123'
+console.log(password.match(passwordpattern))
+
+
+    </script>
+</body>
+</html>
