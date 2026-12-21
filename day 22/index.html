@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>string methods</title>
+</head>
+<body>
+    <script>
+    /*
+    string 
+    string it is a collection of characters taht are enclosed in "" or ''
+    how to define string 
+    let str="hello world"
+
+    strings operartions
+    length
+    charAt it specifies character at specified index
+    At method:
+    it specifies character at specified index and it allows negative indexs
+    cahrcodeat
+    it specifies the ascci values at specified index
+    uppercase 
+    lower case
+    slice
+    split
+    it will convert the string into array 
+    repeat
+
+    */
+   let str="hello world"
+   str[0]='z'
+   console.log(str)//hello world
+   console.log(str[0])//h
+   console.log(str[-1])//undefined
+   console.log(str.length)
+   console.log(str.charAt(5))
+   console.log(str.at(-2))
+   console.log(str.charCodeAt(1))
+   console.log(String.fromCharCode(65)); // Output: "A"
+   console.log(str.toLowerCase());
+   console.log(str.toUpperCase());
+
+   console.log(str.slice(4,8))
+   console.log(str.slice(8))
+   console.log(str.slice(-6))//world
+ 
+   let str2=' javascript is a fun'
+   console.log(str2.trim())
+   console.log(str2.trim().split(' '))
+   console.log(str2.trim().split('a'))
+
+   // how to reverse a string by the joins
+   console.log(str2.trim().split('').reverse().join(''))//reverse a string
+
+
+   let name="maneendra"
+   let city="vizag"
+   console.log(name.concat(' ',city))
+
+   console.log(name.repeat('e'))
+   console.log(str2.replace('javascript','development'))
+
+   //search methods
+   //indexof
+   //it is used to fimd the index of a particulor character 
+   //it will not it will return 1
+   //2)includes
+   //it will check weather the particulor substring present is the string or not
+   // it will true or false
+ 
+
+console.log(name.indexOf('i')); // Fixed capital 'O' -> 1
+console.log(name.indexOf('a')); // Fixed capital 'O' -> 3
+
+console.log(str2.includes('javascript')); // true
+
+function ispalindrome(str) {
+  let reversed = str.split('').reverse().join(''); // Fixed 'john' -> 'join'
+  console.log(reversed == str);
+}
+ispalindrome('mom');   // true
+ispalindrome('daddy'); // false
+
+let c = 0;
+for (let i of str2.trim()) {
+  if ('aeiou'.includes(i)) { // Fixed comma to dot (.) and [] to ()
+    c++;
+  }
+}
+console.log('vowels count', c); // vowels count 6
+
+
+    </script>
+</body>
+</html>

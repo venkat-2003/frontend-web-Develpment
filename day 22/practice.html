@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice question</title>
+</head>
+<body>
+    <script>
+     //find the length of string   
+    let a="maneendra"
+    console.log(a.length)
+
+    // to print each character
+    let b="venkatmaneendra"
+
+    for(let i=0;i<b.length;i++){
+        console.log(b[i]);
+    }
+
+    //convert a string into a upper case
+    let c="pavan"
+    console.log(c.toUpperCase())
+
+    //reverse a string using loop 
+    let d="venkat"
+    let e=""
+    for(let i=d.length-1;i>=0;i--){
+        e+=d[i]
+    }
+    console.log(e)
+
+    //Reverse a string using split(), reverse(), and join().
+     let f="learning progamming is very hard"
+     console.log(f.trim().split().reverse().join(''))
+
+
+     //count number of spaces in string
+     let g ="maneendra is learning js";
+     let count = 0;
+     for(let i=0;i<g.length;i++){
+        if(g[i]==" "){
+            count++;
+        }
+     }
+     console.log(count)
+
+     //check the string is palidrome or not 
+     function ispalindrome(name){
+        let reversed=name.split('').reverse().join('')
+        console.log(reversed)
+     }
+     ispalindrome('bat')
+
+
+     //replace all spaces with hypens
+     let word="javascript is a responsive for the webpage"
+     console.log(word.replace(' ','-'))
+    </script>
+</body>
+</html>
