@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java script array introduction</title>
+</head>
+<body>
+    <script>
+        /*
+        array
+        it a used to store multiple items in a single variable
+        can be asscessed using numbered index
+        it is mutable
+        it can be hemogenous and hetrogeous
+
+        how to define a array
+        let arr['html','css']
+
+        accsess of the array
+        console.log(arr)
+
+
+        methods in array
+        1)length
+        2)at 
+        it is used to specified the position of the index
+
+        splice methos
+        it is used to add update or modify the items in an array
+        arr.splice(startindex,delcount,item1,item2,item3)
+
+        //push
+        it will add the item at the ending
+        //pop
+        it will remove the item at the ending
+        //unshif
+        it will add the item at the begining
+        //shif
+        it will remove the item at the begining
+
+        joins
+        it will convert the array into string based on the separator
+
+        //concat is one method
+        it is used to merge two are more arrays
+
+        //flat
+        it will convert the mutidimensional array into single dimensional array
+        */
+
+        let arr=['html','css','javascript']
+
+        console.log(arr)
+
+        //accses of items
+         console.log(arr[0])
+         console.log(arr[1])
+         console.log(arr[-1])//undefined
+
+         //how array is mutable
+         arr[0]='html5'
+
+         //how to add element
+         arr[3]='react'
+         arr[4]='python'
+
+         console.log(arr)
+         console.log(arr.length)
+         console.log(arr.at(0))//html
+
+
+         // splice 
+         //delete the element
+         arr.splice(-1,1)
+
+         //splice modify
+         arr.splice(0,3,'python','java','mongodb')
+         console.log(arr)
+
+         //splice add
+         arr.splice(3,0,'html','css','js')
+         console.log(arr)
+
+         arr.push('bootstrsp')
+         arr.push('tailwindcss')
+         arr.pop()
+         arr.unshift('web foundamentals')
+         arr.unshift('basics')
+         arr.shift()
+        console.log(arr)
+
+        console.log(arr.reverse())
+        console.log(arr.join(' '))
+        console.log(arr.join('-'))
+        console.log(arr.join(' tech '))
+        console.log(arr.concat(['mysql'],['flask'],['python']))
+
+        //slice it is used to slice out the part of an array
+        console.log(arr.slice(0,3))
+
+
+        let arr2=[['html','css',['js',['react']]]]
+        console.log(arr.flat(3))
+        
+        //search methods
+        console.log(arr.indexOf('js'))
+        console.log(arr.includes('bootstrap'))
+        //includes it will check the exittenance of an item and returns true or false
+
+        //objects
+        // it is used to store the data in key value pairs
+        // it can accessced by named index
+
+        //the define of an obj
+        //let obj={
+       // name:'john' }
+
+       let obj={
+        name:'john'
+       }
+       //access
+       console.log(obj)
+
+       //each value dot or square
+
+       console.log(obj.name)
+       console.log(obj['name'])
+
+       //add
+       obj.age='23'
+       obj['city']='hyd'
+
+       //modify
+       obj['city']='vizag'
+
+       //delete
+       delete obj['age']
+
+       console.log(obj)
+
+       //add the all keys of object in the array
+       console.log(obj.keys[obj])
+       //add the all values of abject in the array
+        console.log(obj.values[obj])
+        //to add key value pair into an array
+        console.log(obj.entries[obj])
+
+        console.log(obj)
+
+        let obj2={
+            name:'venkat'
+        }
+
+        //it will allow the only modification
+        //object.eval(object)
+
+        //it wont allow add, delete ,and modifications
+        object.freeze(obj)
+
+        obj2.name='venkatttttttt'
+        obj2.age=23
+        obj2.age=34
+        
+    </script>
+</body>
+</html>
