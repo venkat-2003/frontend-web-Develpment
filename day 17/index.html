@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basic introduction to java script </title>
+</head>
+
+<body>
+    <!-- \
+    static webpages
+    html 
+    css 
+    bootstrap
+    
+    dynamic webpages
+    js
+    react
+    ex: addtocart,search, sorting, signup, validations, api calling(crud)
+
+    javascript
+    it is a interpretted programming language that is used to create dynamic nature 
+    or interaction to web pages
+
+    topics
+    variables
+    datatypes
+    conditional statements
+    loops
+    string methods
+    array and object methods
+    asynchronous
+    api calling
+
+    how to insert javascript
+    1) inline
+    <button onclick='console.log("hello js from inline")'>click </button>
+
+
+    2) internal
+    <script>
+        console.log('hello from internal')
+    </script>
+
+    3) external
+    demo.js
+    console.log('hello from external')
+    <script src="demo.js"></script>
+
+
+
+
+
+
+    
+    -->
+    <button onclick='console.log("hello js from inline")'>click </button>
+
+    <script src="demo.js"></script>
+    <script>
+        // console.log('hello from internal')
+        // var a = 1
+        // let b = 2
+        // const c = 3
+        // console.log(a, b, c)
+        /*
+        
+    variables 
+    variables are like containers used to store the values and the values could be 
+    anything
+
+    variable are defined with var,let and const keywords followed by variable name
+    (identifier) followed by value
+
+    var a=1
+    let b=2
+    const c=3
+    console.log(a,b,c)
+
+        variable terms
+        1) variable declaration
+        allocating a memory to the variable
+        var dec;
+
+        2) undefined
+        a variable without a value
+
+        3) assignment
+        memory allocation is on one line and value assigining on another line
+        var as;
+        as=20;
+        console.log(as)
+
+        4) initialization
+        memory allocation and value assigning on same line
+        var a=10
+
+        5) not defined
+        when we log undeclared variable
+
+        6) hoisting 
+        hoisting is a behaviour where the declaration of a variables and functions
+        are moved to top even before the execution
+
+       console.log(d)//
+       var d=20
+
+
+       datatypes
+       1) primitive datatypes
+       a) which can store single value
+       b) which are immutable
+       c) which stores in stack
+
+       1) string
+       it is collection of characters that are enlosed in single or double quotes or ``
+
+       var str='hello world'
+       var str=`hello world`
+       var str="hello world"
+       console.log(str)
+
+       how string is a immutable
+       
+        var str = "hello world"
+        str[0] = 'z'
+        console.log(str)//hello world
+        console.log(str[0])//h
+
+        2)  number
+        var num=1
+        var num1=-10
+        var num2=-10.7
+        console.log(num,num1,num2)
+
+        3) boolean - true or false
+        var isadmin=false
+        var ismentor=true
+        var isstudent=false
+        var ispremium=true
+        var isactive=true
+
+        4) undefined
+        when a variable doen't have a value
+
+        5) null
+        it is intentional absence of value
+
+       2) non primitive datatypes
+       a) which can store multiple values
+       b) which are mutable
+       c) which stores in heap memory
+
+       1) array
+
+       it is used to store the multiple items in a single varaible and can be 
+       accessing using numbered indexing
+
+       let arr=['html','css','python']
+       arr[2]='javascript'
+       console.log(arr)
+
+       2) object
+       it is used to store the multiple values in a key value pairs and 
+       can be accessed using named indexing
+
+       let obj={
+       name:'john',
+       age:25
+       }
+       console.log(obj)
+
+       //dot notation
+       console.log(obj.name)
+       //square notation
+       console.log(obj['age'])
+
+       3) functions
+       reusable block of code
+       function greet(){
+       console.log('welcome to the js class')
+       }
+       greet()
+
+        */
+
+        var str = "hello world"
+        str[0] = 'z'
+        console.log(str)//hello world
+        console.log(str[0])//h
+
+        var num=1
+        var num1=-10
+        var num2=-10.7
+        console.log(num,num1,num2)
+
+        var ispremium=true
+        var isactive=false
+        console.log(ispremium,isactive)
+
+        var d;
+        console.log(d)
+        console.log(d+1)//nan
+
+        var emp1=null
+        console.log(emp1+1)//1
+
+
+        let arr=['html','css','python']
+       arr[2]='javascript'
+       console.log(arr)
+
+       let obj={
+       name:'john',
+       age:25
+       }
+       console.log(obj)
+       //dot notation
+       console.log(obj.name)
+       //square notation
+       console.log(obj['age'])
+
+
+        function greet(){
+       console.log('welcome to the js class')
+       }
+       greet()
+
+       console.log(typeof str)
+
+    </script>
+</body>
+
+</html>
