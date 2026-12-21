@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    /*
+    types of function
+    named function
+    arrow functions
+    anonomous function
+    -- when a function is defined without function name 
+    function div(a,b){
+    }
+    self involving function
+    -- when a fuction calls automatically when the page load 
+    //syntax
+     (declaration)()
+    call back function
+    when a function defination is passed to another function as an argument and later excecutes ain the outer function
+
+    */
+     let sum=(a,b)=>{
+        return a+b
+     }
+     console.log(sum(1,2))
+
+     //we can eleimate (),{},and return
+     let mul=a=>a*5
+     console.log(mul(5))
+     
+     // anonomous function
+     let div=function(a,b){
+        return a/b
+     }
+     console.log(div(5,2))
+
+    // self invoking function
+   // (function(){
+       // console.log('welcome to the page')
+   // })()
+
+
+    function addtocart(a){
+        console.log('products are added to the cart')
+        a(order)
+    }
+
+    function payment(b){
+        console.log('payment processed')
+        console.log('payment processing')
+        b()
+    }
+
+     function order(){
+        console.log('order place')
+     }
+    
+     addtocart(payment)
+    </script> 
+    
+</body>
+</html>

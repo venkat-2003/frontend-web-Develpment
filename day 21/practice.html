@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>today assigment</title>
+</head>
+<body>
+    <script>
+        function greet(){
+            console.log('welcome to the web page')
+        }
+        greet()
+        
+
+        function studentdetails(name,age,course){
+        console.log(`student name:${name}`);
+        console.log(`age:${age}`);
+        console.log(`course:${course}`);
+        }
+        studentdetails("Ravi", 20, "B.Tech");
+
+        function add(a,b){
+            return  a + b;
+        }
+        function sub(a,b){
+            return a-b;
+        }
+
+        function mul(a,b){
+            return a*b;
+        }
+        function div(a,b){
+            return a/b;
+        }
+        console.log("addition", add(10,5))
+        console.log("subtraction",sub(50,5))
+        console.log("multification",mul(32*3))
+        console.log("division",div(100,7))
+
+       //arrow function
+       let square=(a)=>{
+        return (a*a)
+       }
+       console.log(square(2))
+
+       //anonomous function
+       let welcome=function(){
+        return "hello gust";
+       }
+       console.log(welcome())
+
+       //call back function
+       function registration(a){
+          console.log('registration is done')
+          a(dashboard)
+       }
+       function login(b){
+        console.log('login is done')
+        b()
+       }
+       function dashboard(){
+        console.log('dashboard is open')
+       }
+
+       registration(login)
+
+    </script>
+</body>
+</html>
