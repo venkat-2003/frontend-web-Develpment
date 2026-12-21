@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add to card </title>
+</head>
+<style>
+    .btn{
+        background-color: aqua;
+        color: black;
+        padding: 20px;
+        border-radius: 2px solid black;
+        border:2px;
+    }
+  #details{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+    background-color: beige;
+  }  
+  #details>div{
+    padding:20px;
+    background-color: cadetblue;
+    color: black;
+  }
+</style>
+<body>
+    
+    <button class="btn" onclick="cc()">create card</button>
+    <div id ="details"></div>
+   <script>
+     function cc(){
+        name=prompt("enter your name")
+        marks=prompt("enter your marks")
+        branch=prompt("enter your branch")
+        
+        let btn =document.getElementById('details')
+        let output= `
+        <div>
+         
+          <h1>name: ${name}</h1>
+           <p>marks: ${marks}</p>
+             <h1>${branch}</h1> 
+              
+        </div>
+         `   
+        console.log(output) 
+         btn.innerHTML+=output
+     }
+
+     
+   </script> 
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button onclick="clc('1')">1</button>
+    <button onclick="clc('2')">2</button>
+    <button onclick="clc('3')">3</button>
+    <button onclick="clc('4')">4</button>
+    <button onclick="clc('+')">+</button>
+    <button onclick="clc('-')">-</button>
+    <button onclick=  " calc()" >=</button>
+    <button onclick="ac()">Ac</button>
+    <!-- 
+    functions
+    it is block of code that is used to proceduce specific task when something involves it 
+    it si defined with function keyword followed by paranthesis () may includes parameter  followed block of code 
+
+     function greet(){
+     //block of code
+     console.log('hello user welcome to the page ')
+}
+     involving or calling a function
+     greet()
+
+     parameter:are like local variable which recieves the values
+
+     arguments:arguments are the values that are passed while calling
+
+     terms and conditions
+     1)fuction name stores function defination
+     2)logging of the fuction calling with you the return values
+     3)statements after return will not be excecuted 
+     4)named functions can only be hosted 
+
+     practice task
+     create a button with a function name create card 
+      
+     -->
+    <script>
+      function greet(n='dear'){
+        console.log(`hello ${n} welcome to the page`)
+      }
+      greet('john')
+      greet('maneendra')
+      greet('venkat')
+      greet()
+
+      let box=0;
+      function clc(val){
+        box+=val
+        console.log(val)
+      }
+
+      function calc(){
+        let final=eval(box)
+        console.log(final)
+      }
+      function ac(){
+      box=""
+      console.log('cleared')
+      }
+       greet('jessy')//calling
+
+       function greet(n='dear'){
+        console.log(`hello ${n} welcome to the page`)
+        return i+2
+        console.log('hello world')
+        console.log('hello world')
+        console.log('hello world')
+        console.log('hello world')
+      }
+      console.log(greet)//defination
+      console.loggreet('john')//defination return value      
+    </script>
+</body>
+</html>
